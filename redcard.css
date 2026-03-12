@@ -1,0 +1,198 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding-left: 14px;
+        }
+
+        
+        .header {
+            padding: 20px 50px;
+            margin-left: -25px;
+        }
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: #8B2323; 
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 10px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        
+        .container {
+            background-color: #8B2323; 
+            color: white;
+            display: flex;
+            min-height: 100vh;
+            padding: 80px 50px;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 93%, 93% 100%, 0 100%); 
+            
+
+        }
+
+        
+        .left-side {
+            flex: 1;
+            padding-right: 50px;
+            margin-top: 8%;
+            margin-left: 5%;
+        }
+        .left-side h1 {
+            font-size: 69px;
+            margin-bottom: 20px;
+            font-weight: 900;
+         }
+        .left-side p {
+            font-size: 16px;
+            line-height: 1.5;
+            max-width: 450px;
+            color: black;
+        }
+        .left-side .date {
+            font-weight: 900;
+            margin-top: 28px;
+            font-size: 24px;
+            color: black;
+        
+        }
+        .plusbutton1{
+             width: 8px;
+            height: 8px;
+            background-color: rgb(255, 255, 255);
+            color: rgb(218, 222, 224);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2px;
+            margin-left: 400px;
+            cursor: pointer;
+
+        }
+
+      
+        .right-side {
+            flex: 1;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            background: transparent;
+            border: 1.5px solid white;
+            padding: 12px;
+            color: white;
+            box-sizing: border-box;
+            outline: none;
+        }
+        ::placeholder {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        
+        .award-title {
+            font-size: 24px;
+            font-weight: 900;
+            margin: 30px 0 5px 0;
+            color: rgba(0, 0, 0, 0.884);
+
+            
+        }
+        .award-subtitle {
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 14px;
+             
+        }
+        .checkbox-group input {
+            margin-right: 10px;
+    
+        }
+        textarea {
+            height: 70px;
+            margin-bottom: 25px;
+            resize: none;
+        }
+
+        
+        .success-btn {
+            background-color: white;
+            color: #333;
+            padding: 15px 30px;
+            border: none;
+            font-size: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            width: 90%;
+            justify-content: center;
+            font-weight: 500;
+        }
+        .success-btn span {
+            color: green;
+            font-weight: bold;
+        
+        }
+
+        .plus-button {
+            background-color: white;
+            color: rgb(253, 250, 250);
+            border: none;
+            padding: 0;
+            font-size: 14px;
+            cursor: pointer;
+            margin-left: 10px;
+            width: 15px;
+            height: 15px;
+            display: flex;
+            margin-left: 200px;
+            align-items: center;
+            justify-content: center;
+            margin-right: 133px;
+            
+
+
+        }
+        .plusbutton{
+            width: 8px;
+            height: 8px;
+            background-color: rgb(255, 255, 255);
+            color: rgb(218, 222, 224);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2px;
+            cursor: pointer;
+        }
+        .plus2{
+            
+            margin-left: 380px;
+        }
+        .main-check {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+           
+
+        }
+        .left-side .plus-button {
+            margin-left: 80%;
+            margin-top: 20px;
+        }
+
+        
